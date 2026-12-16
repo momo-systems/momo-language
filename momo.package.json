@@ -1,0 +1,48 @@
+{
+  "$schema": "../momo-engine/docs/contracts/momo.package.schema.json",
+  "id": "momo-language",
+  "name": "Momo Language",
+  "version": "0.1.0",
+  "kind": "crate",
+  "owner": "momo-systems",
+  "requires": {
+    "momo-foundation": "^0.1.0"
+  },
+  "optionalRequires": [],
+  "rust": {
+    "workspace": "rust/Cargo.toml",
+    "crates": [
+      {
+        "name": "momo-script",
+        "path": "rust/momo-script"
+      },
+      {
+        "name": "momo-lang",
+        "path": "rust/momo-lang"
+      }
+    ]
+  },
+  "ui": {
+    "entry": "editor/index.ts",
+    "exports": [
+      "registerMomoLanguage"
+    ]
+  },
+  "assets": null,
+  "contributes": {
+    "modules": [],
+    "panes": [],
+    "extensions": []
+  },
+  "public": null,
+  "content": null,
+  "website": null,
+  "skills": null,
+  "docs": null,
+  "registry": null,
+  "standalone": false,
+  "build": {
+    "test": null,
+    "lint": null
+  }
+}
