@@ -1,0 +1,24 @@
+[workspace]
+members = [
+    "momo-script",
+    "momo-lang",
+]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+authors = ["Momo Systems"]
+categories = ["game-engines"]
+keywords = ["game", "engine", "galgame"]
+license = "MIT"
+repository = "https://github.com/momo-systems/momo-language"
+
+[workspace.dependencies]
+momo-primitive = { path = "../../momo-foundation/rust/momo-primitive", version = "0.1.0" }
+momo-scene = { path = "../../momo-foundation/rust/momo-scene", version = "0.1.0" }
+
+anyhow = "1"
+serde = "1"
+serde_yaml = "0.9.34+deprecated"
+trylog = "0.3"

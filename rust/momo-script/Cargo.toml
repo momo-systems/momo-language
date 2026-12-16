@@ -1,0 +1,25 @@
+[package]
+name = "momo-script"
+description = "Momoscript expression language for Momo."
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+categories.workspace = true
+keywords.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+momo-primitive = { workspace = true }
+anyhow = { workspace = true }
+serde = { workspace = true, features = ["derive"] }
+trylog = { workspace = true, optional = true }
+lalrpop-util = { version = "0.22", features = ["lexer"], optional = true }
+regex = { version = "1", features = ["unicode-perl"] }
+
+[build-dependencies]
+lalrpop = { version = "0.22", optional = true }
+
+[features]
+default = []
+parser = ["lalrpop-util", "lalrpop", "trylog"]

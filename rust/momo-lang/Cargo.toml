@@ -1,0 +1,17 @@
+[package]
+name = "momo-lang"
+description = "Indentation-based .momo screenplay and chat-sim language parser, Blueprint mapper, and Scene/YAML compiler."
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+categories.workspace = true
+keywords.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+anyhow = { workspace = true }
+momo-scene = { workspace = true }
+serde = { workspace = true, features = ["derive"] }
+serde_json = "1"
+serde_yaml = { workspace = true }
